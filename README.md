@@ -36,6 +36,12 @@ agent tools that read and write the same JSON document.
 dsh plugin --profile desktop install https://github.com/alorsss/dsh-agenda
 ```
 
+如果 GitHub 直连不稳定，使用已打包的 release tarball：
+
+```bash
+dsh plugin --profile desktop install https://github.com/alorsss/dsh-agenda/releases/download/v1.1.0/dsh-agenda-1.1.0.tgz
+```
+
 或在 DSH 的 **Plugins** 页面选择从 GitHub / URL 安装，地址填：
 
 ```

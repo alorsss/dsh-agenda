@@ -61,6 +61,8 @@
       "inject": []
     },
     "install": {
+      "preferred": "tarball",
+      "tarball": "https://github.com/alorsss/dsh-agenda/releases/download/v1.1.0/dsh-agenda-1.1.0.tgz",
       "git": "https://github.com/alorsss/dsh-agenda.git"
     }
   },
