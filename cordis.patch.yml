@@ -1,0 +1,5 @@
+# dsh-agenda bundle patch: one host row carries the store, HTTP bridge and agent tools;
+# the client half is served from exports["./client"] and fills the left sidebar seat.
+- insert:
+    - id: dsh-agenda
+      name: 'dsh-agenda'
