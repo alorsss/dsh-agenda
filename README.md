@@ -6,6 +6,7 @@ per-entry colours, countdowns, a recurring daily checklist, an iCalendar feed, a
 agent tools that read and write the same JSON document.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![test](https://github.com/alorsss/dsh-agenda/actions/workflows/test.yml/badge.svg)](https://github.com/alorsss/dsh-agenda/actions/workflows/test.yml)
 
 ![Calendar](docs/agenda-calendar.png)
 
